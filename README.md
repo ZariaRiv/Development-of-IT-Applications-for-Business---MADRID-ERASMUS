@@ -1,4 +1,4 @@
-<img width="463" height="212" alt="image" src="https://github.com/user-attachments/assets/8d887521-e0fd-4887-80d0-8d24f7d5c4f4" /># Development_of_IT_Applications_for_Business
+Development_of_IT_Applications_for_Business
 Repository for projects for class Development of IT Applications for Business from Univeristy of Carlos III in Madrid for academic year 2024/2025. 
 
 Project 1 is about creating two macro buttons in the EmployeeSummary sheet to be able to easier do Employee analysis
